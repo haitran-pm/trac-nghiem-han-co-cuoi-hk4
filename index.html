@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#8b5e34">
+  <meta name="description" content="109 câu trắc nghiệm ôn thi Hán Cổ cuối học kỳ 4 khóa X, kèm giải thích theo tài liệu.">
+  <title>Ôn thi Hán Cổ - Cuối học kỳ 4</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="bar">
+    <div class="heading">
+      <h1>Ôn thi Hán Cổ - Cuối học kỳ 4</h1>
+      <p class="subtitle">109 câu thực hành · Khóa X · Chọn đáp án để xem lời giải từ tài liệu.</p>
+      <div class="progress" role="progressbar" aria-label="Tiến độ làm bài" aria-valuemin="0" aria-valuemax="109" aria-valuenow="0" id="progress"><span id="progressBar"></span></div>
+    </div>
+    <div class="stats" aria-label="Thống kê bài làm">
+      <div class="pill">Đã làm: <strong id="done">0</strong>/<span id="total">109</span></div>
+      <div class="pill">Đúng: <strong id="correct">0</strong></div>
+      <div class="pill">Sai: <strong id="wrong">0</strong></div>
+    </div>
+  </div>
+  <div class="toolbar-shell">
+  <div class="toolbar" role="group" aria-label="Công cụ trắc nghiệm">
+    <input id="search" class="search" type="search" placeholder="Tìm chữ Hán, âm Hán Việt, đáp án hoặc lời giải..." autocomplete="off" aria-label="Tìm kiếm câu hỏi">
+    <select id="filter" aria-label="Lọc câu hỏi">
+      <option value="all">Tất cả câu hỏi</option>
+      <option value="unanswered">Chưa làm</option>
+      <option value="correct">Đã làm đúng</option>
+      <option value="wrong">Làm sai</option>
+    </select>
+    <button class="secondary" id="shuffleAnswers">Xáo trộn đáp án</button>
+    <button class="secondary" id="shuffleQuestions">Xáo trộn câu hỏi</button>
+    <button id="reset">Làm lại</button>
+  </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="count-line" id="viewCount" aria-live="polite"></div>
+  <section id="quiz" class="grid" aria-label="Danh sách câu hỏi"></section>
+  <p id="empty" class="empty" hidden>Không tìm thấy câu hỏi phù hợp.</p>
+</main>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
